@@ -1,0 +1,35 @@
+[
+  {
+    "_id": "1",
+    "nombre": "Nicolas",
+    "apellido": "Corcos",
+    "email": "admin@pizzeria.com",
+    "password": "hash_admin",
+    "telefono": "1168569021",
+    "rol": "admin",
+    "activo": true,
+    "createdAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "_id": "2",
+    "nombre": "Juan",
+    "apellido": "Perez",
+    "email": "juan@pizzeria.com",
+    "password": "hash_juan",
+    "telefono": "1168569022",
+    "rol": "cliente",
+    "activo": true,
+    "createdAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "_id": "3",
+    "nombre": "Maria",
+    "apellido": "Gomez",
+    "email": "maria@pizzeria.com",
+    "password": "hash_maria",
+    "telefono": "1168569023",
+    "rol": "cliente",
+    "activo": true,
+    "createdAt": "2026-12-07T10:00:00.000Z"
+  }
+]

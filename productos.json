@@ -1,0 +1,31 @@
+
+[
+  {
+    "_id": "1",
+    "nombre": "Muzzarella",
+    "descripcion": "Pizza clásica con salsa de tomate, mozzarella y aceitunas",
+    "ingredientes": ["Salsa de tomate", "Mozzarella", "Aceitunas", "Orégano"],
+    "categoriaId": "1",
+    "tamanios": [
+      { "nombre": "Mediana", "precio": 12000 },
+      { "nombre": "Grande", "precio": 16000 }
+    ],
+    "disponible": true,
+    "createdAt": "2026-12-07T10:00:00.000Z",
+    "updatedAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "_id": "2",
+    "nombre": "Napolitana",
+    "descripcion": "Pizza con mozzarella, tomate en rodajas y ajo",
+    "ingredientes": ["Salsa de tomate", "Mozzarella", "Tomate", "Ajo", "Orégano"],
+    "categoriaId": "1",
+    "tamanios": [
+      { "nombre": "Mediana", "precio": 13500 },
+      { "nombre": "Grande", "precio": 18000 }
+    ],
+    "disponible": true,
+    "createdAt": "2026-12-07T10:00:00.000Z",
+    "updatedAt": "2026-12-07T10:00:00.000Z"
+  }
+]
