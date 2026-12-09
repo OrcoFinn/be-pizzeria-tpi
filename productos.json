@@ -27,5 +27,33 @@
     "disponible": true,
     "createdAt": "2026-12-07T10:00:00.000Z",
     "updatedAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "_id": "3",
+    "nombre": "Jamón y Morrón",
+    "descripcion": "Pizza con mozzarella, tomate en rodajas y ajo",
+    "ingredientes": ["Salsa de tomate", "Mozzarella", "Jamón", "Morrón", "Orégano"],
+    "categoriaId": "1",
+    "tamanios": [
+      { "nombre": "Mediana", "precio": 13500 },
+      { "nombre": "Grande", "precio": 18000 }
+    ],
+    "disponible": true,
+    "createdAt": "2026-12-07T10:00:00.000Z",
+    "updatedAt": "2026-12-07T10:00:00.000Z"
+  },
+  {
+    "_id": "4",
+    "nombre": "Pizza 2 quesos",
+    "descripcion": "Pizza de Mozzarella, Roquefort, nueces y miel",
+    "ingredientes": ["Salsa de tomate", "Mozzarella", "Roquefort", "Nueces", "Miel", "Orégano"],
+    "categoriaId": "2",
+    "tamanios": [
+      { "nombre": "Mediana", "precio": 13500 },
+      { "nombre": "Grande", "precio": 18000 }
+    ],
+    "disponible": true,
+    "createdAt": "2026-12-07T10:00:00.000Z",
+    "updatedAt": "2026-12-07T10:00:00.000Z"
   }
 ]
