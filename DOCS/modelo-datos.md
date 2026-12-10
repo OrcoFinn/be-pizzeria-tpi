@@ -316,11 +316,11 @@ Los mismos documentos están también en archivos separados dentro de esta carpe
     "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
     "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
   },
-  {
+   {
     "_id": { "$oid": "6750d3000000000000000005" },
     "nombre": "Fugazzeta rellena",
     "descripcion": "Pizza rellena de Jamon y muzzarella con cebolla",
-    "ingredientes": ["Salsa de tomate", "Queso vegetal", "Berenjena", "Zucchini", "Morrón", "Orégano"],
+    "ingredientes": ["Jamon", "Mozzarella", "Cebolla", "Orégano"],
     "categoriaId": { "$oid": "6750c2000000000000000003" },
     "tamanios": [
       { "nombre": "Mediana", "precio": 14000 },
