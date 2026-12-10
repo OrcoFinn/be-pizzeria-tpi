@@ -17,8 +17,8 @@
   },
   {
     "_id": { "$oid": "6750c2000000000000000003" },
-    "nombre": "Veganas",
-    "descripcion": "Pizzas elaboradas con ingredientes de origen vegetal",
+    "nombre": "Rellenas",
+    "descripcion": "Pizzas rellenas con bordes de queso o ingredientes adicionales",
     "activa": true,
     "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
     "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }

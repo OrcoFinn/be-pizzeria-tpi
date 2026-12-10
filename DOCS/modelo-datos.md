@@ -247,8 +247,8 @@ Los mismos documentos están también en archivos separados dentro de esta carpe
   },
   {
     "_id": { "$oid": "6750c2000000000000000003" },
-    "nombre": "Veganas",
-    "descripcion": "Pizzas elaboradas con ingredientes de origen vegetal",
+    "nombre": "Rellenas",
+    "descripcion": "Pizzas rellenas con bordes de queso o ingredientes adicionales",
     "activa": true,
     "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
     "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
@@ -318,8 +318,8 @@ Los mismos documentos están también en archivos separados dentro de esta carpe
   },
   {
     "_id": { "$oid": "6750d3000000000000000005" },
-    "nombre": "Vegetales asados",
-    "descripcion": "Pizza vegana con queso vegetal, berenjena, zucchini y morrón asados",
+    "nombre": "Fugazzeta rellena",
+    "descripcion": "Pizza rellena de Jamon y muzzarella con cebolla",
     "ingredientes": ["Salsa de tomate", "Queso vegetal", "Berenjena", "Zucchini", "Morrón", "Orégano"],
     "categoriaId": { "$oid": "6750c2000000000000000003" },
     "tamanios": [
