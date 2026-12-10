@@ -2,7 +2,7 @@
 
 ## 1. Dominio elegido
 
-Sistema de pedidos online para una pizzería, que permite a usuarios registrados consultar el catálogo de pizzas y realizar pedidos para retirar por el local. Los pagos se realizan en efectivo al momento del retiro.
+Sistema de pedidos online para una pizzería, que permite a usuarios registrados consultar el catálogo de pizzas, realizar pedidos para retirar por el local y pagar en efectivo.
 
 ## 2. Modelo de datos
 
