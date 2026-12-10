@@ -1,10 +1,10 @@
 [
   {
-    "_id": "674a42345678901234567890",
-    "usuarioId": "674a12345678901234567891",
+    "_id": { "$oid": "6750e4000000000000000001" },
+    "usuarioId": { "$oid": "6750a1000000000000000002" },
     "productos": [
       {
-        "productoId": "674a32345678901234567890",
+        "productoId": { "$oid": "6750d3000000000000000001" },
         "nombre": "Muzzarella",
         "tamanio": "Grande",
         "cantidad": 2,
@@ -12,7 +12,7 @@
         "subtotal": 32000
       },
       {
-        "productoId": "674a32345678901234567891",
+        "productoId": { "$oid": "6750d3000000000000000002" },
         "nombre": "Napolitana",
         "tamanio": "Mediana",
         "cantidad": 1,
@@ -27,29 +27,29 @@
     "historialEstados": [
       {
         "estado": "pendiente",
-        "fecha": "2026-12-08T10:00:00.000Z",
-        "actualizadoPor": "674a12345678901234567890"
+        "fecha": { "$date": "2026-12-08T10:00:00.000Z" },
+        "actualizadoPor": null
       },
       {
         "estado": "confirmado",
-        "fecha": "2026-12-08T10:05:00.000Z",
-        "actualizadoPor": "674a12345678901234567890"
+        "fecha": { "$date": "2026-12-08T10:05:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
       },
       {
         "estado": "en_preparacion",
-        "fecha": "2026-12-08T10:10:00.000Z",
-        "actualizadoPor": "674a12345678901234567890"
+        "fecha": { "$date": "2026-12-08T10:10:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
       }
     ],
-    "createdAt": "2026-12-08T10:00:00.000Z",
-    "updatedAt": "2026-12-08T10:10:00.000Z"
+    "createdAt": { "$date": "2026-12-08T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-08T10:10:00.000Z" }
   },
   {
-    "_id": "674a42345678901234567891",
-    "usuarioId": "674a12345678901234567892",
+    "_id": { "$oid": "6750e4000000000000000002" },
+    "usuarioId": { "$oid": "6750a1000000000000000003" },
     "productos": [
       {
-        "productoId": "674a32345678901234567890",
+        "productoId": { "$oid": "6750d3000000000000000001" },
         "nombre": "Muzzarella",
         "tamanio": "Mediana",
         "cantidad": 1,
@@ -64,19 +64,19 @@
     "historialEstados": [
       {
         "estado": "pendiente",
-        "fecha": "2026-12-08T11:00:00.000Z",
+        "fecha": { "$date": "2026-12-08T11:00:00.000Z" },
         "actualizadoPor": null
       }
     ],
-    "createdAt": "2026-12-08T11:00:00.000Z",
-    "updatedAt": "2026-12-08T11:00:00.000Z"
+    "createdAt": { "$date": "2026-12-08T11:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-08T11:00:00.000Z" }
   },
   {
-    "_id": "674a42345678901234567892",
-    "usuarioId": "674a12345678901234567891",
+    "_id": { "$oid": "6750e4000000000000000003" },
+    "usuarioId": { "$oid": "6750a1000000000000000002" },
     "productos": [
       {
-        "productoId": "674a32345678901234567891",
+        "productoId": { "$oid": "6750d3000000000000000002" },
         "nombre": "Napolitana",
         "tamanio": "Grande",
         "cantidad": 2,
@@ -91,26 +91,26 @@
     "historialEstados": [
       {
         "estado": "pendiente",
-        "fecha": "2026-12-08T12:00:00.000Z",
+        "fecha": { "$date": "2026-12-08T12:00:00.000Z" },
         "actualizadoPor": null
       },
       {
         "estado": "confirmado",
-        "fecha": "2026-12-08T12:05:00.000Z",
-        "actualizadoPor": "674a12345678901234567890"
+        "fecha": { "$date": "2026-12-08T12:05:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
       },
       {
         "estado": "en_preparacion",
-        "fecha": "2026-12-08T12:15:00.000Z",
-        "actualizadoPor": "674a12345678901234567890"
+        "fecha": { "$date": "2026-12-08T12:15:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
       },
       {
         "estado": "listo_para_retirar",
-        "fecha": "2026-12-08T12:30:00.000Z",
-        "actualizadoPor": "674a12345678901234567890"
+        "fecha": { "$date": "2026-12-08T12:30:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
       }
     ],
-    "createdAt": "2026-12-08T12:00:00.000Z",
-    "updatedAt": "2026-12-08T12:30:00.000Z"
+    "createdAt": { "$date": "2026-12-08T12:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-08T12:30:00.000Z" }
   }
 ]

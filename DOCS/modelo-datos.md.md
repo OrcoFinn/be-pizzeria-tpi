@@ -2,16 +2,16 @@
 
 ## 1. Dominio elegido
 
-Sistema de pedidos online para una pizzería, que permite a usuarios registrados consultar el catálogo de pizzas y realizar pedidos para retirar por el local. Los pagos se realizan en efectivo al momento del retiro.
+Sistema de pedidos para la Pizzeria "Napo", permite a los usuarios registrados consultar el menú y realizar pedidos para retirar por el local. Los pagos se realizan en efectivo al momento del retiro.
 
 ## 2. Modelo de datos
 
-La base de datos se llama `pizzeria` y está compuesta por cuatro colecciones:
+La base de datos se llama `pizzeria_db` y está compuesta por cuatro colecciones:
 
 - `users`: almacena los usuarios registrados y sus roles.
-- `categories`: almacena las categorías de pizzas.
-- `products`: almacena las pizzas disponibles en el catálogo.
-- `orders`: almacena los pedidos realizados por los clientes.
+- `categorias`: almacena las categorías de pizzas.
+- `productos`: almacena las pizzas disponibles en el catálogo.
+- `pedidos`: almacena los pedidos realizados por los clientes.
 
 ### Diagrama de colecciones
 
@@ -32,7 +32,7 @@ La base de datos se llama `pizzeria` y está compuesta por cuatro colecciones:
 | `createdAt` | Date | Fecha de creación |
 | `updatedAt` | Date | Fecha de última modificación |
 
-### Colección `categories`
+### Colección `categorias`
 
 | Campo | Tipo | Descripción |
 |---|---|---|
@@ -43,7 +43,7 @@ La base de datos se llama `pizzeria` y está compuesta por cuatro colecciones:
 | `createdAt` | Date | Fecha de creación |
 | `updatedAt` | Date | Fecha de última modificación |
 
-### Colección `products`
+### Colección `productos`
 
 | Campo | Tipo | Descripción |
 |---|---|---|
@@ -63,7 +63,7 @@ Cada objeto de `tamanios` contiene:
 - `nombre`: String. Puede ser `Mediana` o `Grande`.
 - `precio`: Number. Precio correspondiente al tamaño.
 
-### Colección `orders`
+### Colección `pedidos`
 
 | Campo | Tipo | Descripción |
 |---|---|---|
