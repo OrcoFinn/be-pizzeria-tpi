@@ -182,6 +182,277 @@ Las referencias son consistentes entre colecciones:
 
 Los mismos documentos están también en archivos separados dentro de esta carpeta: `users.json`, `categorias.json`, `productos.json` y `pedidos.json`.
 
+### `users`
+
+```json
+[
+  {
+    "_id": { "$oid": "6750a1000000000000000001" },
+    "nombre": "Nicolas",
+    "apellido": "Corcos",
+    "email": "admin@pizzeria.com",
+    "password": "$2b$10$hashDeEjemploAdmin0000000000000000000000000000000000",
+    "telefono": "1168569021",
+    "rol": "admin",
+    "activo": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750a1000000000000000002" },
+    "nombre": "Juan",
+    "apellido": "Perez",
+    "email": "juan@pizzeria.com",
+    "password": "$2b$10$hashDeEjemploJuan00000000000000000000000000000000000",
+    "telefono": "1168569022",
+    "rol": "cliente",
+    "activo": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750a1000000000000000003" },
+    "nombre": "Maria",
+    "apellido": "Gomez",
+    "email": "maria@pizzeria.com",
+    "password": "$2b$10$hashDeEjemploMaria0000000000000000000000000000000000",
+    "telefono": "1168569023",
+    "rol": "cliente",
+    "activo": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  }
+]
+```
+
+### `categorias`
+
+```json
+[
+  {
+    "_id": { "$oid": "6750c2000000000000000001" },
+    "nombre": "Clásicas",
+    "descripcion": "Pizzas tradicionales",
+    "activa": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750c2000000000000000002" },
+    "nombre": "Especiales",
+    "descripcion": "Pizzas con ingredientes y combinaciones únicas",
+    "activa": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750c2000000000000000003" },
+    "nombre": "Veganas",
+    "descripcion": "Pizzas elaboradas con ingredientes de origen vegetal",
+    "activa": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  }
+]
+```
+
+### `productos`
+
+```json
+[
+  {
+    "_id": { "$oid": "6750d3000000000000000001" },
+    "nombre": "Muzzarella",
+    "descripcion": "Pizza clásica con salsa de tomate, mozzarella y aceitunas",
+    "ingredientes": ["Salsa de tomate", "Mozzarella", "Aceitunas", "Orégano"],
+    "categoriaId": { "$oid": "6750c2000000000000000001" },
+    "tamanios": [
+      { "nombre": "Mediana", "precio": 12000 },
+      { "nombre": "Grande", "precio": 16000 }
+    ],
+    "disponible": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750d3000000000000000002" },
+    "nombre": "Napolitana",
+    "descripcion": "Pizza con mozzarella, tomate en rodajas y ajo",
+    "ingredientes": ["Salsa de tomate", "Mozzarella", "Tomate", "Ajo", "Orégano"],
+    "categoriaId": { "$oid": "6750c2000000000000000001" },
+    "tamanios": [
+      { "nombre": "Mediana", "precio": 13500 },
+      { "nombre": "Grande", "precio": 18000 }
+    ],
+    "disponible": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750d3000000000000000003" },
+    "nombre": "Jamón y Morrón",
+    "descripcion": "Pizza con mozzarella, jamón cocido y morrón asado",
+    "ingredientes": ["Salsa de tomate", "Mozzarella", "Jamón", "Morrón", "Orégano"],
+    "categoriaId": { "$oid": "6750c2000000000000000001" },
+    "tamanios": [
+      { "nombre": "Mediana", "precio": 13500 },
+      { "nombre": "Grande", "precio": 18000 }
+    ],
+    "disponible": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750d3000000000000000004" },
+    "nombre": "Pizza 2 quesos",
+    "descripcion": "Pizza de mozzarella, roquefort, nueces y miel",
+    "ingredientes": ["Salsa de tomate", "Mozzarella", "Roquefort", "Nueces", "Miel", "Orégano"],
+    "categoriaId": { "$oid": "6750c2000000000000000002" },
+    "tamanios": [
+      { "nombre": "Mediana", "precio": 13500 },
+      { "nombre": "Grande", "precio": 18000 }
+    ],
+    "disponible": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750d3000000000000000005" },
+    "nombre": "Vegetales asados",
+    "descripcion": "Pizza vegana con queso vegetal, berenjena, zucchini y morrón asados",
+    "ingredientes": ["Salsa de tomate", "Queso vegetal", "Berenjena", "Zucchini", "Morrón", "Orégano"],
+    "categoriaId": { "$oid": "6750c2000000000000000003" },
+    "tamanios": [
+      { "nombre": "Mediana", "precio": 14000 },
+      { "nombre": "Grande", "precio": 19000 }
+    ],
+    "disponible": true,
+    "createdAt": { "$date": "2026-12-07T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-07T10:00:00.000Z" }
+  }
+]
+```
+
+### `pedidos`
+
+```json
+[
+  {
+    "_id": { "$oid": "6750e4000000000000000001" },
+    "usuarioId": { "$oid": "6750a1000000000000000002" },
+    "productos": [
+      {
+        "productoId": { "$oid": "6750d3000000000000000001" },
+        "nombre": "Muzzarella",
+        "tamanio": "Grande",
+        "cantidad": 2,
+        "precioUnitario": 16000,
+        "subtotal": 32000
+      },
+      {
+        "productoId": { "$oid": "6750d3000000000000000002" },
+        "nombre": "Napolitana",
+        "tamanio": "Mediana",
+        "cantidad": 1,
+        "precioUnitario": 13500,
+        "subtotal": 13500
+      }
+    ],
+    "total": 45500,
+    "estado": "en_preparacion",
+    "metodoPago": "efectivo",
+    "estadoPago": "pendiente",
+    "historialEstados": [
+      {
+        "estado": "pendiente",
+        "fecha": { "$date": "2026-12-08T10:00:00.000Z" },
+        "actualizadoPor": null
+      },
+      {
+        "estado": "confirmado",
+        "fecha": { "$date": "2026-12-08T10:05:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
+      },
+      {
+        "estado": "en_preparacion",
+        "fecha": { "$date": "2026-12-08T10:10:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
+      }
+    ],
+    "createdAt": { "$date": "2026-12-08T10:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-08T10:10:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750e4000000000000000002" },
+    "usuarioId": { "$oid": "6750a1000000000000000003" },
+    "productos": [
+      {
+        "productoId": { "$oid": "6750d3000000000000000001" },
+        "nombre": "Muzzarella",
+        "tamanio": "Mediana",
+        "cantidad": 1,
+        "precioUnitario": 12000,
+        "subtotal": 12000
+      }
+    ],
+    "total": 12000,
+    "estado": "pendiente",
+    "metodoPago": "efectivo",
+    "estadoPago": "pendiente",
+    "historialEstados": [
+      {
+        "estado": "pendiente",
+        "fecha": { "$date": "2026-12-08T11:00:00.000Z" },
+        "actualizadoPor": null
+      }
+    ],
+    "createdAt": { "$date": "2026-12-08T11:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-08T11:00:00.000Z" }
+  },
+  {
+    "_id": { "$oid": "6750e4000000000000000003" },
+    "usuarioId": { "$oid": "6750a1000000000000000002" },
+    "productos": [
+      {
+        "productoId": { "$oid": "6750d3000000000000000002" },
+        "nombre": "Napolitana",
+        "tamanio": "Grande",
+        "cantidad": 2,
+        "precioUnitario": 18000,
+        "subtotal": 36000
+      }
+    ],
+    "total": 36000,
+    "estado": "listo_para_retirar",
+    "metodoPago": "efectivo",
+    "estadoPago": "pendiente",
+    "historialEstados": [
+      {
+        "estado": "pendiente",
+        "fecha": { "$date": "2026-12-08T12:00:00.000Z" },
+        "actualizadoPor": null
+      },
+      {
+        "estado": "confirmado",
+        "fecha": { "$date": "2026-12-08T12:05:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
+      },
+      {
+        "estado": "en_preparacion",
+        "fecha": { "$date": "2026-12-08T12:15:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
+      },
+      {
+        "estado": "listo_para_retirar",
+        "fecha": { "$date": "2026-12-08T12:30:00.000Z" },
+        "actualizadoPor": { "$oid": "6750a1000000000000000001" }
+      }
+    ],
+    "createdAt": { "$date": "2026-12-08T12:00:00.000Z" },
+    "updatedAt": { "$date": "2026-12-08T12:30:00.000Z" }
+  }
+]
+```
 
 ## 8. Consideraciones de implementación
 
